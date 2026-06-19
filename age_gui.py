@@ -31,7 +31,7 @@ def calculate_age():
 
 root = tk.Tk()
 root.title("Age Calculator")
-root.geometry("400x200")
+root.geometry("800x400")
 
 title = tk.Label(root, text="Age Calculator", font=("Arial", 16))
 title.pack(pady=10)
